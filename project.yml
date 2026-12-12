@@ -1,0 +1,22 @@
+name: RED-SHADOW-FREE-FIRE
+options:
+  bundleIdPrefix: com.redshadow
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  RED-SHADOW-FREE-FIRE:
+    type: application
+    platform: iOS
+    sources:
+      - path: RED-SHADOW
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.redshadow.freefire
+        PRODUCT_NAME: RED SHADOW
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_KEY_CFBundleDisplayName: RED SHADOW
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_STYLE: Manual
